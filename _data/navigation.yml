@@ -1,0 +1,16 @@
+# main links
+main:
+  - title: "illustration"
+    url: /tags/illustration
+  - title: "painting"
+    url: /tags/painting
+  - title: "lil guys"
+  - url: /tags/lil-guys
+  # - title: "About"
+  #   url: https://mmistakes.github.io/minimal-mistakes/about/
+  # - title: "Sample Posts"
+  #   url: /year-archive/
+  # - title: "Sample Collections"
+  #   url: /collection-archive/
+  # - title: "Sitemap"
+  #   url: /sitemap/
