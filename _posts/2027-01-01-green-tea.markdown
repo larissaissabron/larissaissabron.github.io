@@ -1,0 +1,8 @@
+---
+layout: single
+title:  "Green Tea"
+date:   2027-01-01
+tags: illustration
+---
+
+<img src="/assets/images/greentea.jpg">
