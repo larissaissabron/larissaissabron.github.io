@@ -2,9 +2,13 @@
 main:
   - title: "illustration"
     url: /tags/illustration
+    description: "ohhhh"
   - title: "painting"
     url: /tags/painting
+    description: "yuh yes"
   - title: "lil guys"
+    url: /tags/lilguys
+    description: "uh hum"
   - url: /tags/lil-guys
   # - title: "About"
   #   url: https://mmistakes.github.io/minimal-mistakes/about/
