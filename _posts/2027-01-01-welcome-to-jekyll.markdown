@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title:  "Welcome to Jekyll!"
 date:   2027-01-01 20:00:54 -0700
 categories: jekyll update
